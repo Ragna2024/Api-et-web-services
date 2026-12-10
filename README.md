@@ -1,4 +1,3 @@
-# TPs 
 
 ## TP 1 – API TMDB 
 

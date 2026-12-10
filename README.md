@@ -1,4 +1,4 @@
-# TPs API REST
+# TPs 
 
 ## TP 1 – API TMDB 
 

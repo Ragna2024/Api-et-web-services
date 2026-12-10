@@ -20,10 +20,5 @@ Scripts Python utilisant `requests` sur https://jsonplaceholder.typicode.com (AP
 | `ex5.py` | Gestion des erreurs (404, réseau, timeout, nouvelles tentatives) |
 | `api.py`, `rapport.py` | Mini-projet : rapport d'activité (CSV et JSON) |
 
-### Utilisation
 
-```bash
-pip install requests
-python ex1.py
-python rapport.py
-```
+

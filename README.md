@@ -1,13 +1,13 @@
 # TPs API REST
 
-## TP 1 – API TMDB (Postman)
+## TP 1 – API TMDB 
 
 Documentation de l'API TMDB réalisée avec Postman.
 
 - [Consulter la documentation Postman](https://documenter.getpostman.com/view/60815087/2sBYPy1WYQ)
 - La clé API n'est pas incluse : elle est à renseigner dans la variable `api_key` de l'environnement Postman.
 
-## TP 2 – Scripter avec une API REST (JSONPlaceholder)
+## TP 2 – Scripter avec une API REST 
 
 Scripts Python utilisant `requests` sur https://jsonplaceholder.typicode.com (API gratuite, sans clé).
 
